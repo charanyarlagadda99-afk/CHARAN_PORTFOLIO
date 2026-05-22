@@ -10,4 +10,5 @@
 * { margin: 0; padding: 0; box-sizing: border-box; }
 html { background: var(--bg); color: var(--ink); font-family: var(--font-mono); scroll-behavior: auto; }
 body { overflow-x: hidden; cursor: none; }
-* { cursor: none !important; }
+body:not(.dragging) * { cursor: none !important; }
+body.dragging * { cursor: grabbing !important; }
