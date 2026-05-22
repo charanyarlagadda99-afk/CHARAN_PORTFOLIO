@@ -1,0 +1,5 @@
+{
+  "buildCommand": "cd blueprint-portfolio && npm run build",
+  "installCommand": "cd blueprint-portfolio && npm install",
+  "outputDirectory": "blueprint-portfolio/.next"
+}
