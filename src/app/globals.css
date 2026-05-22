@@ -1,0 +1,13 @@
+@import "tailwindcss";
+:root {
+  --bg: #FFFFFF;
+  --ink: #1A1A2E;
+  --accent: #4F46E5;
+  --surface: #F4F4F8;
+  --muted: #6B7280;
+  --font-mono: 'JetBrains Mono', monospace;
+}
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html { background: var(--bg); color: var(--ink); font-family: var(--font-mono); scroll-behavior: auto; }
+body { overflow-x: hidden; cursor: none; }
+* { cursor: none !important; }
